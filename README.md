@@ -24,7 +24,7 @@
 
 ## 🚀 Projetos em destaque
 
-- [indin2027-edge-yolo-venomous-pests](https://github.com/DouglasTeyh/indin2027-edge-yolo-venomous-pests) — Edge AI: comparação de YOLOv8n, YOLO11n e YOLO26n para detecção de animais peçonhentos em Raspberry Pi 4/5
+- [desafio-backend-jr-claro](https://github.com/DouglasTeyh/desafio-backend-jr-claro) — Desafio técnico backend: API RESTful em Spring Boot, SPA em Angular e observabilidade com Grafana e Prometheus (Docker)
 - [pesquisa-yolo-esp32cam-deteccao](https://github.com/DouglasTeyh/pesquisa-yolo-esp32cam-deteccao) — VenomESP: detecção em tempo real de animais peçonhentos com YOLOv8n, ESP32-CAM e API FastAPI
 - [vuejs-clickfarmafront](https://github.com/DouglasTeyh/vuejs-clickfarmafront) — ClickFarma: e-commerce de farmácia full-stack com Vue.js 3, Spring Boot, MySQL e Docker
 - [glow-mobile-app](https://github.com/DouglasTeyh/glow-mobile-app) — GLOW: marketplace mobile geolocalizado de beleza e estética (Flutter + Spring Boot API)
